@@ -1,0 +1,15 @@
+C:\Users\ACER\Desktop\TaskObject\TaskObject\bin\Debug\net5.0\TaskObject.exe
+C:\Users\ACER\Desktop\TaskObject\TaskObject\bin\Debug\net5.0\TaskObject.deps.json
+C:\Users\ACER\Desktop\TaskObject\TaskObject\bin\Debug\net5.0\TaskObject.runtimeconfig.json
+C:\Users\ACER\Desktop\TaskObject\TaskObject\bin\Debug\net5.0\TaskObject.runtimeconfig.dev.json
+C:\Users\ACER\Desktop\TaskObject\TaskObject\bin\Debug\net5.0\TaskObject.dll
+C:\Users\ACER\Desktop\TaskObject\TaskObject\bin\Debug\net5.0\TaskObject.pdb
+C:\Users\ACER\Desktop\TaskObject\TaskObject\obj\Debug\net5.0\TaskObject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\Desktop\TaskObject\TaskObject\obj\Debug\net5.0\TaskObject.AssemblyInfoInputs.cache
+C:\Users\ACER\Desktop\TaskObject\TaskObject\obj\Debug\net5.0\TaskObject.AssemblyInfo.cs
+C:\Users\ACER\Desktop\TaskObject\TaskObject\obj\Debug\net5.0\TaskObject.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\TaskObject\TaskObject\obj\Debug\net5.0\TaskObject.dll
+C:\Users\ACER\Desktop\TaskObject\TaskObject\obj\Debug\net5.0\refint\TaskObject.dll
+C:\Users\ACER\Desktop\TaskObject\TaskObject\obj\Debug\net5.0\TaskObject.pdb
+C:\Users\ACER\Desktop\TaskObject\TaskObject\obj\Debug\net5.0\TaskObject.genruntimeconfig.cache
+C:\Users\ACER\Desktop\TaskObject\TaskObject\obj\Debug\net5.0\ref\TaskObject.dll

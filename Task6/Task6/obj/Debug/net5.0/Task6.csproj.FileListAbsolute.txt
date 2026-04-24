@@ -1,0 +1,15 @@
+C:\Users\ACER\Desktop\Task6\Task6\obj\Debug\net5.0\Task6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\Desktop\Task6\Task6\obj\Debug\net5.0\Task6.AssemblyInfoInputs.cache
+C:\Users\ACER\Desktop\Task6\Task6\obj\Debug\net5.0\Task6.AssemblyInfo.cs
+C:\Users\ACER\Desktop\Task6\Task6\obj\Debug\net5.0\Task6.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\Task6\Task6\bin\Debug\net5.0\Task6.exe
+C:\Users\ACER\Desktop\Task6\Task6\bin\Debug\net5.0\Task6.deps.json
+C:\Users\ACER\Desktop\Task6\Task6\bin\Debug\net5.0\Task6.runtimeconfig.json
+C:\Users\ACER\Desktop\Task6\Task6\bin\Debug\net5.0\Task6.runtimeconfig.dev.json
+C:\Users\ACER\Desktop\Task6\Task6\bin\Debug\net5.0\Task6.dll
+C:\Users\ACER\Desktop\Task6\Task6\bin\Debug\net5.0\Task6.pdb
+C:\Users\ACER\Desktop\Task6\Task6\obj\Debug\net5.0\Task6.dll
+C:\Users\ACER\Desktop\Task6\Task6\obj\Debug\net5.0\refint\Task6.dll
+C:\Users\ACER\Desktop\Task6\Task6\obj\Debug\net5.0\Task6.pdb
+C:\Users\ACER\Desktop\Task6\Task6\obj\Debug\net5.0\Task6.genruntimeconfig.cache
+C:\Users\ACER\Desktop\Task6\Task6\obj\Debug\net5.0\ref\Task6.dll

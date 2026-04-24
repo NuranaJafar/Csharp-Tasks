@@ -1,0 +1,24 @@
+﻿using System;
+using System.Runtime.InteropServices;
+
+namespace TaskObject
+{
+    class Car
+    {
+        public string brand;
+        public string model;
+        public void drive() {"Masinim " + brand + " " + model + " modelidir.";}
+    }
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+           
+            
+            Car.car = new Car();
+            p.brand = "Mercedes";
+            p.model = "C200";
+            p.drive();
+        }
+    }
+}

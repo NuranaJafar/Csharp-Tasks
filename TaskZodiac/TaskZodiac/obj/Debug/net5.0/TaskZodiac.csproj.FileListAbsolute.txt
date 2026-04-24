@@ -1,0 +1,15 @@
+C:\Users\ACER\Desktop\TaskZodiac\TaskZodiac\obj\Debug\net5.0\TaskZodiac.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\Desktop\TaskZodiac\TaskZodiac\obj\Debug\net5.0\TaskZodiac.AssemblyInfoInputs.cache
+C:\Users\ACER\Desktop\TaskZodiac\TaskZodiac\obj\Debug\net5.0\TaskZodiac.AssemblyInfo.cs
+C:\Users\ACER\Desktop\TaskZodiac\TaskZodiac\obj\Debug\net5.0\TaskZodiac.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\TaskZodiac\TaskZodiac\bin\Debug\net5.0\TaskZodiac.exe
+C:\Users\ACER\Desktop\TaskZodiac\TaskZodiac\bin\Debug\net5.0\TaskZodiac.deps.json
+C:\Users\ACER\Desktop\TaskZodiac\TaskZodiac\bin\Debug\net5.0\TaskZodiac.runtimeconfig.json
+C:\Users\ACER\Desktop\TaskZodiac\TaskZodiac\bin\Debug\net5.0\TaskZodiac.runtimeconfig.dev.json
+C:\Users\ACER\Desktop\TaskZodiac\TaskZodiac\bin\Debug\net5.0\TaskZodiac.dll
+C:\Users\ACER\Desktop\TaskZodiac\TaskZodiac\bin\Debug\net5.0\TaskZodiac.pdb
+C:\Users\ACER\Desktop\TaskZodiac\TaskZodiac\obj\Debug\net5.0\TaskZodiac.dll
+C:\Users\ACER\Desktop\TaskZodiac\TaskZodiac\obj\Debug\net5.0\refint\TaskZodiac.dll
+C:\Users\ACER\Desktop\TaskZodiac\TaskZodiac\obj\Debug\net5.0\TaskZodiac.pdb
+C:\Users\ACER\Desktop\TaskZodiac\TaskZodiac\obj\Debug\net5.0\TaskZodiac.genruntimeconfig.cache
+C:\Users\ACER\Desktop\TaskZodiac\TaskZodiac\obj\Debug\net5.0\ref\TaskZodiac.dll

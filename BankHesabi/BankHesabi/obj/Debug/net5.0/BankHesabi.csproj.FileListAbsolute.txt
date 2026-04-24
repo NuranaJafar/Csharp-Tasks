@@ -1,0 +1,15 @@
+C:\Users\ACER\Desktop\BankHesabi\BankHesabi\obj\Debug\net5.0\BankHesabi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\Desktop\BankHesabi\BankHesabi\obj\Debug\net5.0\BankHesabi.AssemblyInfoInputs.cache
+C:\Users\ACER\Desktop\BankHesabi\BankHesabi\obj\Debug\net5.0\BankHesabi.AssemblyInfo.cs
+C:\Users\ACER\Desktop\BankHesabi\BankHesabi\obj\Debug\net5.0\BankHesabi.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\BankHesabi\BankHesabi\bin\Debug\net5.0\BankHesabi.exe
+C:\Users\ACER\Desktop\BankHesabi\BankHesabi\bin\Debug\net5.0\BankHesabi.deps.json
+C:\Users\ACER\Desktop\BankHesabi\BankHesabi\bin\Debug\net5.0\BankHesabi.runtimeconfig.json
+C:\Users\ACER\Desktop\BankHesabi\BankHesabi\bin\Debug\net5.0\BankHesabi.runtimeconfig.dev.json
+C:\Users\ACER\Desktop\BankHesabi\BankHesabi\bin\Debug\net5.0\BankHesabi.dll
+C:\Users\ACER\Desktop\BankHesabi\BankHesabi\bin\Debug\net5.0\BankHesabi.pdb
+C:\Users\ACER\Desktop\BankHesabi\BankHesabi\obj\Debug\net5.0\BankHesabi.dll
+C:\Users\ACER\Desktop\BankHesabi\BankHesabi\obj\Debug\net5.0\refint\BankHesabi.dll
+C:\Users\ACER\Desktop\BankHesabi\BankHesabi\obj\Debug\net5.0\BankHesabi.pdb
+C:\Users\ACER\Desktop\BankHesabi\BankHesabi\obj\Debug\net5.0\BankHesabi.genruntimeconfig.cache
+C:\Users\ACER\Desktop\BankHesabi\BankHesabi\obj\Debug\net5.0\ref\BankHesabi.dll

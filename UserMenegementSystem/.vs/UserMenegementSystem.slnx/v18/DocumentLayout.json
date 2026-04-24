@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ACER\\Desktop\\UserMenegementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A80F2954-3491-A017-9796-F0E71D1F6E5E}|UserMenegementSystem\\UserMenegementSystem.csproj|c:\\users\\acer\\desktop\\usermenegementsystem\\usermenegementsystem\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A80F2954-3491-A017-9796-F0E71D1F6E5E}|UserMenegementSystem\\UserMenegementSystem.csproj|solutionrelative:usermenegementsystem\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A80F2954-3491-A017-9796-F0E71D1F6E5E}|UserMenegementSystem\\UserMenegementSystem.csproj|c:\\users\\acer\\desktop\\usermenegementsystem\\usermenegementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A80F2954-3491-A017-9796-F0E71D1F6E5E}|UserMenegementSystem\\UserMenegementSystem.csproj|solutionrelative:usermenegementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Desktop\\UserMenegementSystem\\UserMenegementSystem\\User.cs",
+              "RelativeDocumentMoniker": "UserMenegementSystem\\User.cs",
+              "ToolTip": "C:\\Users\\ACER\\Desktop\\UserMenegementSystem\\UserMenegementSystem\\User.cs",
+              "RelativeToolTip": "UserMenegementSystem\\User.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:08:56.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Desktop\\UserMenegementSystem\\UserMenegementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "UserMenegementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\ACER\\Desktop\\UserMenegementSystem\\UserMenegementSystem\\Program.cs",
+              "RelativeToolTip": "UserMenegementSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:06:43.064Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

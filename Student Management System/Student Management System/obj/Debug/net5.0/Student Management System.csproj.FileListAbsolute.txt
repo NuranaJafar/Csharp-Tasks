@@ -1,0 +1,15 @@
+C:\Users\ACER\Desktop\Student Management System\Student Management System\bin\Debug\net5.0\Student Management System.exe
+C:\Users\ACER\Desktop\Student Management System\Student Management System\bin\Debug\net5.0\Student Management System.deps.json
+C:\Users\ACER\Desktop\Student Management System\Student Management System\bin\Debug\net5.0\Student Management System.runtimeconfig.json
+C:\Users\ACER\Desktop\Student Management System\Student Management System\bin\Debug\net5.0\Student Management System.runtimeconfig.dev.json
+C:\Users\ACER\Desktop\Student Management System\Student Management System\bin\Debug\net5.0\Student Management System.dll
+C:\Users\ACER\Desktop\Student Management System\Student Management System\bin\Debug\net5.0\Student Management System.pdb
+C:\Users\ACER\Desktop\Student Management System\Student Management System\obj\Debug\net5.0\Student Management System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\Desktop\Student Management System\Student Management System\obj\Debug\net5.0\Student Management System.AssemblyInfoInputs.cache
+C:\Users\ACER\Desktop\Student Management System\Student Management System\obj\Debug\net5.0\Student Management System.AssemblyInfo.cs
+C:\Users\ACER\Desktop\Student Management System\Student Management System\obj\Debug\net5.0\Student Management System.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\Student Management System\Student Management System\obj\Debug\net5.0\Student Management System.dll
+C:\Users\ACER\Desktop\Student Management System\Student Management System\obj\Debug\net5.0\refint\Student Management System.dll
+C:\Users\ACER\Desktop\Student Management System\Student Management System\obj\Debug\net5.0\Student Management System.pdb
+C:\Users\ACER\Desktop\Student Management System\Student Management System\obj\Debug\net5.0\Student Management System.genruntimeconfig.cache
+C:\Users\ACER\Desktop\Student Management System\Student Management System\obj\Debug\net5.0\ref\Student Management System.dll

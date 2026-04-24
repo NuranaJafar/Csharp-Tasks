@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ACER\\Desktop\\Avtomobil\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{430C38EA-CB69-A056-5963-986CD88371AB}|Avtomobil\\Avtomobil.csproj|c:\\users\\acer\\desktop\\avtomobil\\avtomobil\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{430C38EA-CB69-A056-5963-986CD88371AB}|Avtomobil\\Avtomobil.csproj|solutionrelative:avtomobil\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{430C38EA-CB69-A056-5963-986CD88371AB}|Avtomobil\\Avtomobil.csproj|c:\\users\\acer\\desktop\\avtomobil\\avtomobil\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{430C38EA-CB69-A056-5963-986CD88371AB}|Avtomobil\\Avtomobil.csproj|solutionrelative:avtomobil\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{430C38EA-CB69-A056-5963-986CD88371AB}|Avtomobil\\Avtomobil.csproj|c:\\users\\acer\\desktop\\avtomobil\\avtomobil\\electriccar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{430C38EA-CB69-A056-5963-986CD88371AB}|Avtomobil\\Avtomobil.csproj|solutionrelative:avtomobil\\electriccar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{430C38EA-CB69-A056-5963-986CD88371AB}|Avtomobil\\Avtomobil.csproj|c:\\users\\acer\\desktop\\avtomobil\\avtomobil\\sportcar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{430C38EA-CB69-A056-5963-986CD88371AB}|Avtomobil\\Avtomobil.csproj|solutionrelative:avtomobil\\sportcar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ElectricCar.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Desktop\\Avtomobil\\Avtomobil\\ElectricCar.cs",
+              "RelativeDocumentMoniker": "Avtomobil\\ElectricCar.cs",
+              "ToolTip": "C:\\Users\\ACER\\Desktop\\Avtomobil\\Avtomobil\\ElectricCar.cs",
+              "RelativeToolTip": "Avtomobil\\ElectricCar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T21:40:56.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SportCar.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Desktop\\Avtomobil\\Avtomobil\\SportCar.cs",
+              "RelativeDocumentMoniker": "Avtomobil\\SportCar.cs",
+              "ToolTip": "C:\\Users\\ACER\\Desktop\\Avtomobil\\Avtomobil\\SportCar.cs",
+              "RelativeToolTip": "Avtomobil\\SportCar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T21:37:14.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Desktop\\Avtomobil\\Avtomobil\\Car.cs",
+              "RelativeDocumentMoniker": "Avtomobil\\Car.cs",
+              "ToolTip": "C:\\Users\\ACER\\Desktop\\Avtomobil\\Avtomobil\\Car.cs",
+              "RelativeToolTip": "Avtomobil\\Car.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwBYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T21:29:40.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Desktop\\Avtomobil\\Avtomobil\\Program.cs",
+              "RelativeDocumentMoniker": "Avtomobil\\Program.cs",
+              "ToolTip": "C:\\Users\\ACER\\Desktop\\Avtomobil\\Avtomobil\\Program.cs",
+              "RelativeToolTip": "Avtomobil\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T21:27:59.994Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
